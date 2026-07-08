@@ -58,7 +58,6 @@ export default function CardRow({ title, cards, onCardClick }) {
                 <div className="w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-black text-xl font-bold shadow-lg hover:bg-white transition-colors">
                   ▶
                 </div>
-                <span className="text-white text-xs font-semibold text-center px-2 drop-shadow-md">{card.label}</span>
               </motion.div>
 
               {/* Red glow border on hover */}

@@ -13,7 +13,7 @@ export default function Navbar({ profile }) {
         whileHover={{ scale: 1.05 }}
         className="font-bebas text-3xl tracking-widest text-[#e50914] drop-shadow-[0_0_16px_rgba(229,9,20,0.5)] select-none"
       >
-        ❤️ SHAWTYFLIX
+        ❤️ SWEETUUUFLIX
       </motion.div>
 
       <div className="flex items-center gap-6 text-sm text-gray-300">

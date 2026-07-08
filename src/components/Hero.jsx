@@ -5,12 +5,21 @@ export default function Hero({ onPlay, onLetter }) {
     <div className="relative h-screen flex items-end pb-20 overflow-hidden">
       {/* Background Video */}
       <video
-        src="/hero_bg.mp4"
+        src="/hero_bg.mov"
         autoPlay
         muted
         loop
         playsInline
-        className="absolute inset-0 w-full h-full object-cover"
+        style={{
+          position: 'absolute',
+          top: '50%',
+          left: '50%',
+          width: '100vh',
+          height: '100vw',
+          objectFit: 'cover',
+          transform: 'translate(-50%, -50%) rotate(-90deg)',
+          zIndex: 0
+        }}
       />
       
       {/* Gradient overlay */}
@@ -27,7 +36,7 @@ export default function Hero({ onPlay, onLetter }) {
           transition={{ delay: 0.2 }}
           className="text-xs tracking-[4px] text-[#f5c518] uppercase mb-3 drop-shadow-md"
         >
-          ✨ ShawtyFlix Original — A Story Worth Watching Forever
+          ✨ SweetuuuFlix Original — A Story Worth Watching Forever
         </motion.div>
 
         <motion.h1

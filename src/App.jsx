@@ -4,9 +4,10 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import CardRow from './components/CardRow';
 import Gallery from './components/Gallery';
+import VideoGallery from './components/VideoGallery';
 import VideoModal from './components/VideoModal';
 import MusicPlayer from './components/MusicPlayer';
-import Reasons from './components/Reasons';
+
 import Messages from './components/Messages';
 import Letter from './components/Letter';
 
@@ -38,8 +39,8 @@ const VIDEO_DATA = {
   v6: { title: 'Golden Moments ✨',    desc: 'Every single moment with you shines like gold.',                    src: 'video6.mp4' },
   v7: { title: 'Always You 💖',        desc: 'It was always going to be you. Always.',                            src: 'video7.mp4' },
   letter: {
-    title: '💌 Happy birthday to my shawtyy🫶🫶',
-    desc: `You have turned 22 years today, so gorgeous, beautiful, smart, matured. I love you so much and missing you every moment of my life.\n\nOn this beautiful day, i want to tell u one thing Follow your passion and love me more and more🫶🫶 and i obviously love u moreee my bby ✨`,
+    title: '💌 Happy 20th Birthday, My Loveee! 🎂🎉❤️',
+    desc: `You have turned 20 years old today 🥹❤️. So gorgeous, so beautiful, so smart, and so mature. 😍✨ I love you so much and I miss you every moment of my life. 🫶❤️\n\nOn this beautiful day, I just want to tell you one thing... Follow your passion and love me more and more. 🫶🥹❤️ And obviously, I love you moreeee, my babyyy. 😚✨\n\nAne me keva mangu chu ke I love you so muchhh... more than anything. ❤️ Like literally, more than anything in this whole world. 🌍🥹 I want you every second of my life. ⏳💖\n\nI promise to love you, support you, annoy you, tease you, protect you, and choose you every single day. 🫶❤️\n\nI love you sooooo muchhhhhhh, my prettiest human. 😭❤️ You are my home, my peace, my happiness, and my favorite person. 🥹✨\n\nUmmahhhhhhhhh 😘😘😘❤️❤️❤️`,
     src: null,
   },
 };
@@ -101,12 +102,12 @@ export default function App() {
         <Hero onPlay={() => openVideo('v1')} onLetter={() => openVideo('letter')} />
         <CardRow title='📸 Our Memories <span style="color:#f5c518">— The Best Episodes</span>' cards={MEMORY_CARDS} onCardClick={openCard} />
         <Gallery />
-        <Reasons />
+        <VideoGallery />
         <Letter />
         <Messages />
         <CardRow title='🌟 Fan Favorites <span style="color:#f5c518">— Watch Again</span>' cards={FAVORITE_CARDS} onCardClick={openCard} />
         <footer className="text-center py-10 text-gray-600 text-sm">
-          Made with <span className="text-[#e50914]">♥</span> just for you — © ShawtyFlix 2026
+          Made with <span className="text-[#e50914]">♥</span> just for you — © SweetuuuFlix 2026
         </footer>
       </motion.div>
 

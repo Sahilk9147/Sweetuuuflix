@@ -22,7 +22,7 @@ export default function ProfileScreen({ onSelect }) {
         transition={{ delay: 0.1, type: 'spring', stiffness: 120 }}
         className="font-bebas text-5xl tracking-widest text-[#e50914] drop-shadow-[0_0_24px_rgba(229,9,20,0.6)]"
       >
-        ❤️ SHAWTYFLIX
+        ❤️ SWEETUUUFLIX
       </motion.div>
 
       <motion.h2

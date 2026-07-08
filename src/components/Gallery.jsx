@@ -2,19 +2,9 @@ import { motion, AnimatePresence, useInView } from 'framer-motion';
 import { useRef, useState } from 'react';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 
-const movieTitles = [
-  'The Day We Met 💫','My Favourite Scene 🎬','Golden Hour With You 🌅',
-  'Love Story, Vol. 1 📖','Just the Two of Us 🌹','A Thousand Reasons 💛',
-  'You Are My Home 🏡','The Best Day Ever ☀️','Crazy in Love 💞',
-  'Written in the Stars ⭐','Every Little Thing 🌸','Forever Yours 💍',
-  'The One That Got My Heart 💘','Sunset Boulevard ❤️','Something Beautiful 🎀',
-  'Notebook Moments 📓','La Vie en Rose 🌹','Our Secret World 🔮',
-  'Butterflies 🦋','Head Over Heels 👟','Always & Forever 🕊️',
-  'You Had Me at Hello 💬','More Than Words 🎵','Meant to Be 🌙',
-  'The Best Chapter Yet 📚','Wild Hearts 🌊','Happy Ever After 🎉',
-];
 
-const TOTAL = 27;
+
+const TOTAL = 149;
 const photos = Array.from({ length: TOTAL }, (_, i) => `/photos/photo${i + 1}.jpg`);
 
 export default function Gallery() {
@@ -46,16 +36,7 @@ export default function Gallery() {
             onClick={() => setLb(i)}
             className="relative flex-shrink-0 w-48 h-64 rounded-xl overflow-hidden cursor-pointer group shadow-lg"
           >
-            <img src={src} alt={movieTitles[i]} className="w-full h-full object-cover" loading="lazy" />
-            <motion.div
-              initial={{ opacity: 0 }}
-              whileHover={{ opacity: 1 }}
-              transition={{ duration: 0.2 }}
-              className="absolute inset-0 flex items-end p-3"
-              style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.85), transparent)' }}
-            >
-              <span className="text-white text-xs font-bold leading-tight drop-shadow">{movieTitles[i]}</span>
-            </motion.div>
+            <img src={src} alt="" className="w-full h-full object-cover" loading="lazy" />
           </motion.div>
         ))}
       </div>
@@ -94,9 +75,6 @@ export default function Gallery() {
               className="absolute right-5 top-1/2 -translate-y-1/2 bg-white/10 hover:bg-white/25 text-white rounded-full p-3 transition-colors">
               <ChevronRight size={26} />
             </button>
-            <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-[#f5c518] font-bold text-sm text-center px-4">
-              {movieTitles[lb]}
-            </div>
           </motion.div>
         )}
       </AnimatePresence>
